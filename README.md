@@ -1,0 +1,14 @@
+# lumen-assets
+
+Images the Lumen Glass app loads over the network (jsDelivr, pinned by tag).
+
+| Folder | What |
+|---|---|
+| `wallpapers/themes`, `wallpapers/ios` | Wallpapers |
+| `glass/pirate`, `glass/xmas`, `glass/thor` | Scenes behind the glass widgets |
+| `control/<style>/` | Control panel art: `bg`, `backdrop`, `cover`, `preview`; `tiles/` holds the buttons |
+| `premium/{covers,xmas,rewards,misc}` | Premium banner stickers |
+| `source/xmas/<category>` | Original Christmas art (not loaded by the app) |
+
+The app maps its own `assets/...` paths to these with `assets/remote_map.json`. After moving or adding a file: re-run the
+sync, push, tag a new version, and bump the tag in `lib/core/lumen_assets.dart`.
