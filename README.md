@@ -11,6 +11,8 @@ Images the Lumen Glass app loads over the network (jsDelivr, pinned by tag).
 | `icons/originals` | The 40 original app icons an icon pack is made for |
 | `labels` | The NEW ribbon |
 | `xmas_icons` | Christmas app icons (onboarding phone mock) |
+| `flags` | Language flags (language screen) |
+| `fonts/<family>` | The widget fonts (loaded at run time; their licences stay in the app) |
 | `source/xmas/<category>` | Original Christmas art (not loaded by the app) |
 
 The app maps its own `assets/...` paths to these with `assets/remote_map.json`. After moving or adding a file: re-run the
