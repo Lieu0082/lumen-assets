@@ -9,6 +9,7 @@ Images the Lumen Glass app loads over the network (jsDelivr, pinned by tag).
 | `control/<style>/` | Control panel art: `bg`, `backdrop`, `cover`, `preview`; `tiles/` holds the buttons |
 | `premium/{covers,xmas,rewards,misc}` | Premium banner stickers |
 | `icons/originals` | The 40 original app icons an icon pack is made for |
+| `icons/velvet` | Christmas Red icon pack: the 40 velvet and gold app tiles and a blank tile (lossless webp, 250 px) |
 | `labels` | The NEW ribbon |
 | `xmas_icons` | Christmas app icons (onboarding phone mock) |
 | `flags` | Language flags (language screen) |
