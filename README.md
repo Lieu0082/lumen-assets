@@ -8,6 +8,7 @@ Images the Lumen Glass app loads over the network (jsDelivr, pinned by tag).
 | `glass/pirate`, `glass/xmas`, `glass/thor` | Scenes behind the glass widgets |
 | `control/<style>/` | Control panel art: `bg`, `backdrop`, `cover`, `preview`; `tiles/` holds the buttons |
 | `premium/{covers,xmas,rewards,misc}` | Premium banner stickers |
+| `themes` | One picture per theme card (wallpaper, widgets, icons and dock at 09:41), 720x1116; the Themes tab shows it instead of building the screen |
 | `icons/originals` | The 40 original app icons an icon pack is made for |
 | `icons/velvet` | Christmas Red icon pack: the 40 velvet and gold app tiles and a blank tile (lossless webp, 250 px) |
 | `labels` | The NEW ribbon |
