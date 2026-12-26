@@ -12,6 +12,7 @@ Images the Lumen Glass app loads over the network (jsDelivr, pinned by tag).
 | `icon_packs` | One picture per icon pack card (its ten sample tiles, webp with transparency); the Icons tab shows it |
 | `icons/originals` | The 40 original app icons an icon pack is made for |
 | `icons/velvet` | Christmas Red icon pack: the 40 velvet and gold app tiles and a blank tile (lossless webp, 250 px) |
+| `icons/blackglass` | Black Glass icon pack: 50 apps and a blank tile, dark and light (`bg_l_*`), 192 px webp; source sheets in `source/blackglass` |
 | `labels` | The NEW ribbon |
 | `xmas_icons` | Christmas app icons (onboarding phone mock) |
 | `flags` | Language flags (language screen) |
